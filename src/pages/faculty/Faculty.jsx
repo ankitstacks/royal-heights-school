@@ -232,78 +232,7 @@ export default function Faculty() {
           </motion.div>
         </section>
 
-        <section id="faculty-team" className="faculty-team section-shell">
-          <div className="faculty-section-heading">
-            <div>
-              <span className="faculty-kicker">GET TO KNOW OUR TEAM</span>
-              <h2>Meet our educators.</h2>
-            </div>
-            <span className="faculty-heading-mark">
-              <Users size={21} />
-              Faculty profiles
-            </span>
-          </div>
-
-          <div className="faculty-profile-grid">
-            {facultyProfiles.map((person, index) => (
-              <motion.article
-                className="faculty-profile-card"
-                key={person.number}
-                initial={{ opacity: 0, y: 24 }}
-                whileInView={{ opacity: 1, y: 0 }}
-                viewport={{ once: true, amount: 0.15 }}
-                transition={{ duration: 0.45, delay: index * 0.08 }}
-                whileHover={{ y: -7 }}
-              >
-                <div className="faculty-profile-image">
-                  <img src={person.image} alt="Illustrative educator portrait" />
-                  <span className="faculty-profile-number">
-                    {person.number}
-                  </span>
-                  <span className="faculty-profile-subject">
-                    {person.subject}
-                  </span>
-                </div>
-
-                <div className="faculty-profile-body">
-                  <span className="faculty-profile-role">{person.role}</span>
-                  <h3>{person.name}</h3>
-
-                  <div className="faculty-profile-detail">
-                    <GraduationCap size={17} />
-                    <span>
-                      <small>QUALIFICATION</small>
-                      <strong>{person.qualification}</strong>
-                    </span>
-                  </div>
-
-                  <div className="faculty-profile-detail">
-                    <BookOpen size={17} />
-                    <span>
-                      <small>EXPERIENCE</small>
-                      <strong>{person.experience}</strong>
-                    </span>
-                  </div>
-
-                  <div className="faculty-profile-footer">
-                    <span>Profile awaiting school verification</span>
-                    <ArrowUpRight size={17} />
-                  </div>
-                </div>
-              </motion.article>
-            ))}
-          </div>
-
-          <div className="faculty-verification-note">
-            <Star size={18} />
-            <p>
-              <strong>School verification required.</strong> The names,
-              portraits, subjects, qualifications and experience above are
-              placeholders. Replace them with approved faculty information
-              before publishing this page.
-            </p>
-          </div>
-        </section>
+        
 
         <section className="faculty-values-section">
           <div className="section-shell">
